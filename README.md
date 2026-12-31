@@ -218,16 +218,3 @@ This project demonstrates an end-to-end image-classification workflow for identi
 
 Among the five tested approaches, MobileNetV2 achieved the highest recorded test accuracy and macro F1-score. The experiment shows how transfer learning can be useful when working with a relatively small image dataset.
 
-## Repository Contents
-
-```text
-RiceLeaf_Disease_Detection/
-├── Data/                              # Dataset images (if included)
-├── RiceLeaf_Disease_Detection.ipynb   # Main analysis and model notebook
-├── README.md                          # Project documentation
-├── requirements.txt                   # Python dependencies
-├── RiceLeaf_MobileNetV2.keras         # Saved model (generated after training)
-├── RiceLeaf_SVM.pkl                   # Saved SVM model (generated after training)
-├── RiceLeaf_RandomForest.pkl          # Saved Random Forest model (generated after training)
-└── class_names.json                   # Class labels (generated after training)
-```
