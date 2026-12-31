@@ -10,7 +10,7 @@ Rice is one of the most important food crops, and leaf diseases can affect crop 
 
 The notebook explores traditional machine learning, convolutional neural networks (CNNs), data augmentation, and transfer learning with MobileNetV2. The models are compared using test-set evaluation metrics, and MobileNetV2 achieved the strongest reported performance in this experiment.
 
-> **Note:** This is an image-classification learning project. Its predictions should not be treated as a confirmed agricultural diagnosis. Results may vary on images captured in different field conditions.
+
 
 ## Objectives
 
@@ -55,7 +55,6 @@ from pathlib import Path
 dataset_path = Path("Data")
 ```
 
-The original notebook contains a machine-specific Windows path. Change it before running the notebook on another computer.
 
 ## Technologies and Libraries
 
@@ -142,7 +141,7 @@ cd RiceLeaf_Disease_Detection
 
 
 
-### 2. Create a virtual environment (recommended)
+### 2. Create a virtual environment 
 
 ```bash
 python -m venv venv
@@ -160,11 +159,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-If you do not have a `requirements.txt` file yet, install the main libraries:
 
-```bash
-pip install numpy pandas matplotlib seaborn opencv-python pillow scikit-learn tensorflow jupyter
-```
 
 ### 4. Start Jupyter Notebook
 
@@ -182,7 +177,6 @@ The notebook defines a prediction function named `predict_rice_disease`. After t
 predict_rice_disease("path/to/your/rice_leaf_image.jpg")
 ```
 
-The function resizes the image, prepares it for the model, and displays the predicted class and confidence score.
 
 ## Saved Model Files
 
@@ -195,7 +189,7 @@ RiceLeaf_RandomForest.pkl
 class_names.json
 ```
 
-These files are generated when the relevant save-model cells are executed. They are not created merely by cloning the repository. The MobileNetV2 model is used by the notebook's new-image prediction function.
+
 
 ## Challenges and Solutions
 
@@ -237,5 +231,3 @@ RiceLeaf_Disease_Detection/
 ├── RiceLeaf_RandomForest.pkl          # Saved Random Forest model (generated after training)
 └── class_names.json                   # Class labels (generated after training)
 ```
-
-Only include the model files in the repository if you have generated them and intend to share them. Check dataset licensing and file sizes before uploading the dataset or trained model files to GitHub.
